@@ -4,9 +4,10 @@
 -------------------------------------------------------
 -------------------------------------------------------
 
-DEV LOG: VERSION 3.4B1 IS CONFIRMED WORKING ON BLACK OPS II
-VERSION 1.11 Private build is currently in testing.
-New release is expected within the next 6 hrs!
+DEV LOG: VERSION 3.52 is now live for Black ops II Version 1.11
+Loaded using GoldHEN Plugin loading system.
+
+also has an optional Addon off host mod menu you can load!
 
 -------------------------------------------------------
 -------------------------------------------------------
