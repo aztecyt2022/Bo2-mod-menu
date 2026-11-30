@@ -4,7 +4,7 @@
 -------------------------------------------------------
 -------------------------------------------------------
 
-DEV LOG: VERSION 3.52 is now live for Black ops II Version 1.11
+DEV LOG: VERSION 3.52.6 is now live for Black ops II Version 1.11
 Loaded using GoldHEN Plugin loading system.
 
 also has an optional Addon off host mod menu you can load!
